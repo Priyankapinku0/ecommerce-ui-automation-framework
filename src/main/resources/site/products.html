@@ -1,0 +1,33 @@
+<!doctype html>
+<html><head><meta charset="UTF-8"><title>Products</title><link rel="stylesheet" href="/styles.css"></head>
+<body>
+<header>
+  <div class="logo"><img alt="logo" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="/></div>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/products">Products</a>
+    <a href="/view_cart">Cart</a>
+  </nav>
+</header>
+<h2>All Products</h2>
+<div class="search-row">
+  <input id="search_product" placeholder="Search product" />
+  <button id="submit_search" type="button">Search</button>
+</div>
+<h2 id="searched_title" style="display:none;">Searched Products</h2>
+<div class="features_items">
+  <div class="product-image-wrapper" data-name="Blue Top">
+    <div class="productinfo text-center">
+      <p>Blue Top</p>
+      <a href="/product_details/1">View Product</a>
+      <a class="add-to-cart" href="#" data-product-id="1">Add to cart</a>
+    </div>
+  </div>
+</div>
+<div id="cart_modal" class="modal hidden">
+  <p>Added!</p>
+  <button type="button">Continue Shopping</button>
+  <a href="/view_cart"><u>View Cart</u></a>
+</div>
+<script src="/app.js"></script>
+</body></html>
